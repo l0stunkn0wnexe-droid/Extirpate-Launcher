@@ -42,6 +42,7 @@ noteweaver = "1.2.0"
 okhttp = "5.5.1"
 okio = "3.18.2"
 processPhoenix = "3.0.0"
+prismal = "v1.0.8"
 proxyClientAndroid = "0.0.5"
 reorderable = "3.1.0"
 room = "2.8.5"
@@ -136,6 +137,7 @@ okhttp = { module = "com.squareup.okhttp3:okhttp", version.ref = "okhttp" }
 mockwebserver3 = { module = "com.squareup.okhttp3:mockwebserver3", version.ref = "okhttp" }
 okio = { module = "com.squareup.okio:okio", version.ref = "okio" }
 process-phoenix = { module = "com.jakewharton:process-phoenix", version.ref = "processPhoenix" }
+prismal = { module = "com.github.styropyr0.PrismalAGSL:Prismal", version.ref = "prismal" }
 proxy-client-android = { module = "top.fifthlight.touchcontroller:proxy-client-android", version.ref = "proxyClientAndroid" }
 reorderable = { module = "sh.calvin.reorderable:reorderable", version.ref = "reorderable" }
 sqlcipher-android = { module = "net.zetetic:sqlcipher-android", version.ref = "sqlcipher" }
